@@ -1,6 +1,7 @@
 {
   "config_urls": [
     "https://wuxian.one/getconfig",
+    "http://103.112.175.81/getconfig",
     "https://api.wuxian.one/app-config.json",
     "https://wuxian.one/app-config.json",
     "https://cdn.jsdelivr.net/gh/kaiyuanyiqie/public-assets@main/app-config.json",
@@ -11,7 +12,7 @@
   "panel_url": "https://wuxian.one",
   "relay_url": "https://wuxian.one/api/chat",
   "captcha_required": false,
-  "version": 16,
+  "version": 17,
   "api_base": "https://api.wuxian.one",
   "app_latest_version": "0.4.15",
   "app_apk_url": "https://wuxian.one/getapk",
