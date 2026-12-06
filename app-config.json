@@ -5,12 +5,13 @@
     "https://cdn.jsdelivr.net/gh/kaiyuanyiqie/public-assets@main/app-config.json",
     "https://raw.githubusercontent.com/kaiyuanyiqie/public-assets/main/app-config.json",
     "http://43.249.174.201/app-config.json",
-    "http://156.231.117.128/app-config.json"
+    "http://156.231.117.128/app-config.json",
+    "https://wuxian.one/getconfig"
   ],
   "panel_url": "https://wuxian.one",
   "relay_url": "https://wuxian.one/api/chat",
   "captcha_required": false,
-  "version": 14,
+  "version": 15,
   "api_base": "https://api.wuxian.one",
   "app_latest_version": "0.4.15",
   "app_apk_url": "https://wuxian.one/getapk",
