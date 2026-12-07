@@ -12,7 +12,7 @@
   "panel_url": "https://wuxian.one",
   "relay_url": "https://wuxian.one/api/chat",
   "captcha_required": false,
-  "version": 19,
+  "version": 20,
   "api_base": "https://api.wuxian.one",
   "app_latest_version": "0.4.15",
   "app_apk_url": "https://wuxian.one/getapk",
@@ -32,6 +32,8 @@
     "被封使用·普通香港",
     "被封使用·普通日本",
     "被封使用·普通美国",
-    "被封使用·高速⚡️香港"
+    "被封使用·高速⚡️香港",
+    "被封使用·高速⚡️日本",
+    "被封使用·高速⚡️美国"
   ]
 }
