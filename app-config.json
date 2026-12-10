@@ -1,9 +1,9 @@
 {
-  "api_base": "https://mianbandz.xyz",
+  "api_base": "https://api.wuxian.one",
   "app_apk_url": "https://wuxian.one/getapk",
-  "app_latest_version": "0.4.15",
-  "app_min_version": "0.4.15",
-  "app_update_note": "上架了防封协议，开发了被封检测，节点被封自动切换能用的节点。",
+  "app_latest_version": "0.4.16",
+  "app_min_version": "0.4.0",
+  "app_update_note": "优化了获取列表速度；增加了死节点秒切功能；增加了若干安全加密功能。",
   "captcha_required": false,
   "config_urls": [
     "https://wuxian.one/getconfig",
@@ -21,22 +21,30 @@
     "被封使用·高速⚡️香港",
     "被封使用·高速⚡️日本",
     "被封使用·高速⚡️美国",
-    "被封使用·高速⚡️美国家宽"
+    "被封使用·高速⚡️美国家宽",
+    "被封使用·高速⚡️越南",
+    "被封使用·高速⚡️土耳其"
   ],
-  "mac_download_url": "https://wuxian.one/dl/wuxian-macos-arm64-v2.0.1.zip",
-  "mac_latest_version": "2.0.1",
+  "mac_download_url": "https://pan.lansod.cn/f/1X2H8/wuxian-macos-arm64-v2.2.0.zip",
+  "mac_latest_version": "2.2.0",
   "mac_min_version": "2.0.0",
   "mac_update_note": "修复流量单位显示",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 24,
-  "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.0.1.zip",
-  "win_latest_version": "2.0.1",
+  "version": 36,
+  "win_download_url": "https://pan.lansod.cn/f/E4McP/wuxian-windows-x64-v2.2.0.zip",
+  "win_latest_version": "2.2.0",
   "win_min_version": "2.0.0",
   "win_update_note": "修复流量单位显示",
   "home_promo": {
     "enabled": true,
-    "text": "外网精彩内容点我观看",
-    "url": "https://dl.jxrj.cc/jxrj-v1.3.0.apk"
-  }
+    "text": "外网精彩内容点我观看👉",
+    "url": "https://jxrj.cc/intro.html"
+  },
+  "hot_standby_enabled": true,
+  "node_list_connect_timeout_ms": 10000,
+  "node_list_read_timeout_ms": 10000,
+  "node_list_race_enabled": true,
+  "node_list_serial_fallback_enabled": true,
+  "panel_connect_timeout_ms": 4000
 }
