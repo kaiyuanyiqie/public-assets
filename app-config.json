@@ -37,14 +37,14 @@
   "mac_update_note": "修复流量单位显示",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 37,
+  "version": 38,
   "win_download_url": "https://pan.lansod.cn/f/E4McP/wuxian-windows-x64-v2.2.0.zip",
   "win_latest_version": "2.2.0",
   "win_min_version": "2.0.0",
   "win_update_note": "修复流量单位显示",
   "home_promo": {
     "enabled": true,
-    "text": "外网精彩内容点我观看👉",
+    "text": "外网入口👉",
     "url": "https://jxrj.cc/intro.html"
   },
   "hot_standby_enabled": true,
