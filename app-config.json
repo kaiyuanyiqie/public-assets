@@ -29,7 +29,13 @@
     "被封使用·高速⚡️美国·备B",
     "被封使用·高速⚡️美国家宽·备B",
     "被封使用·高速⚡️越南·备B",
-    "被封使用·高速⚡️土耳其·备B"
+    "被封使用·高速⚡️土耳其·备B",
+    "被封使用·高速⚡️香港·备C",
+    "被封使用·高速⚡️日本·备C",
+    "被封使用·高速⚡️美国·备C",
+    "被封使用·高速⚡️美国家宽·备C",
+    "被封使用·高速⚡️越南·备C",
+    "被封使用·高速⚡️土耳其·备C"
   ],
   "mac_download_url": "https://pan.lansod.cn/f/1X2H8/wuxian-macos-arm64-v2.2.0.zip",
   "mac_latest_version": "2.2.0",
@@ -37,7 +43,7 @@
   "mac_update_note": "修复流量单位显示",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 38,
+  "version": 39,
   "win_download_url": "https://pan.lansod.cn/f/E4McP/wuxian-windows-x64-v2.2.0.zip",
   "win_latest_version": "2.2.0",
   "win_min_version": "2.0.0",
