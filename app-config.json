@@ -36,7 +36,10 @@
     "被封使用·高速⚡️美国家宽·备C",
     "被封使用·高速⚡️越南·备C",
     "被封使用·高速⚡️土耳其·备C",
-    "被封使用·高速⚡️美国2·备C"
+    "被封使用·高速⚡️美国2·备C",
+    "被封使用·高速⚡️新加坡",
+    "被封使用·高速⚡️新加坡·备B",
+    "被封使用·高速⚡️新加坡·备C"
   ],
   "mac_download_url": "https://wuxian.one/dl/wuxian-macos-arm64-v2.3.0.zip",
   "mac_latest_version": "2.3.0",
@@ -44,7 +47,7 @@
   "mac_update_note": "本次优化了自动切换，节点坏了会先换同节点的其他入口，修补了一些BUG。",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 42,
+  "version": 43,
   "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.3.0.zip",
   "win_latest_version": "2.3.0",
   "win_min_version": "2.0.0",
