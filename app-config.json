@@ -1,8 +1,192 @@
 {
   "api_base": "https://api.jiedianliebiao.xyz",
-  "app_apk_url": "https://wuxian.one/getapk",
+  "app_apk_url": "https://mianbandz.xyz/getapk",
   "app_latest_version": "0.4.20",
   "app_min_version": "0.4.0",
+  "app_optimize": {
+    "empty_text": "适合该应用的节点马上就来，先用全部节点里的美国节点",
+    "enabled": true,
+    "items": [
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/tiktok.png",
+        "id": "tiktok",
+        "match": "ids",
+        "name": "TikTok",
+        "node_ids": [
+          24,
+          70,
+          79,
+          23,
+          78
+        ],
+        "node_names": [
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "高速⚡️日本",
+          "电信专用日本"
+        ],
+        "sort": 1,
+        "tip": "TikTok 推荐节点 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/x.png",
+        "id": "x",
+        "match": "all",
+        "name": "X",
+        "node_ids": [],
+        "node_names": [],
+        "sort": 2,
+        "tip": "X 全部节点可用 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/youtube.png",
+        "id": "youtube",
+        "match": "all",
+        "name": "YouTube",
+        "node_ids": [],
+        "node_names": [],
+        "sort": 3,
+        "tip": "YouTube 全部节点可用 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/netflix.png",
+        "id": "netflix",
+        "match": "ids",
+        "name": "Netflix",
+        "node_ids": [
+          84,
+          23,
+          77,
+          78
+        ],
+        "node_names": [
+          "推荐·高速⚡️香港",
+          "高速⚡️日本",
+          "电信专用香港",
+          "电信专用日本"
+        ],
+        "sort": 4,
+        "tip": "Netflix 推荐节点 · 点节点即可连接"
+      },
+      {
+        "enabled": false,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/disney.png",
+        "id": "disney",
+        "match": "ids",
+        "name": "Disney+",
+        "node_ids": [],
+        "node_names": [],
+        "sort": 5,
+        "tip": "Disney+ 需要家宽节点 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/chatgpt.png",
+        "id": "chatgpt",
+        "match": "ids",
+        "name": "ChatGPT",
+        "node_ids": [
+          24,
+          70,
+          79,
+          73,
+          78,
+          23,
+          46,
+          43,
+          84,
+          77
+        ],
+        "node_names": [
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "高速⚡️新加坡",
+          "电信专用日本",
+          "高速⚡️日本",
+          "拥堵·高速⚡️土耳其",
+          "拥堵·高速⚡️越南",
+          "推荐·高速⚡️香港",
+          "电信专用香港"
+        ],
+        "sort": 6,
+        "tip": "ChatGPT 推荐节点 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/gemini.png",
+        "id": "gemini",
+        "match": "ids",
+        "name": "Gemini",
+        "node_ids": [
+          24,
+          70,
+          79,
+          73,
+          78,
+          23,
+          46,
+          43,
+          84,
+          77
+        ],
+        "node_names": [
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "高速⚡️新加坡",
+          "电信专用日本",
+          "高速⚡️日本",
+          "拥堵·高速⚡️土耳其",
+          "拥堵·高速⚡️越南",
+          "推荐·高速⚡️香港",
+          "电信专用香港"
+        ],
+        "sort": 7,
+        "tip": "Gemini 推荐节点 · 点节点即可连接"
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/claude.png",
+        "id": "claude",
+        "match": "ids",
+        "name": "Claude",
+        "node_ids": [
+          24,
+          70,
+          79,
+          73,
+          78,
+          23,
+          46,
+          43,
+          84,
+          77
+        ],
+        "node_names": [
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "高速⚡️新加坡",
+          "电信专用日本",
+          "高速⚡️日本",
+          "拥堵·高速⚡️土耳其",
+          "拥堵·高速⚡️越南",
+          "推荐·高速⚡️香港",
+          "电信专用香港"
+        ],
+        "sort": 8,
+        "tip": "Claude 推荐节点 · 点节点即可连接"
+      }
+    ],
+    "subtitle": "点应用，自动挑对节点",
+    "title": "应用优化"
+  },
   "app_update_note": "本次优化了自动切换，增加了自动切换说明，修补了一些BUG。",
   "captcha_required": false,
   "config_urls": [
@@ -41,14 +225,14 @@
     "被封使用·高速⚡️新加坡·备B",
     "被封使用·高速⚡️新加坡·备C"
   ],
-  "mac_download_url": "https://wuxian.one/dl/wuxian-macos-arm64-v2.3.0.zip",
+  "mac_download_url": "https://mianbandz.xyz/dl/wuxian-macos-arm64-v2.3.0.zip",
   "mac_latest_version": "2.3.0",
   "mac_min_version": "2.0.0",
   "mac_update_note": "本次优化了自动切换，节点坏了会先换同节点的其他入口，修补了一些BUG。",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 43,
-  "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.3.0.zip",
+  "version": 51,
+  "win_download_url": "https://mianbandz.xyz/dl/wuxian-windows-x64-v2.3.0.zip",
   "win_latest_version": "2.3.0",
   "win_min_version": "2.0.0",
   "win_update_note": "本次优化了自动切换，节点坏了会先换同节点的其他入口，修补了一些BUG。",
@@ -58,6 +242,7 @@
     "url": "https://jxrj.cc/intro.html"
   },
   "hot_standby_enabled": true,
+  "ios_tutorial_url": "https://mianbandz.xyz/ios.html",
   "node_list_connect_timeout_ms": 10000,
   "node_list_read_timeout_ms": 10000,
   "node_list_race_enabled": true,
