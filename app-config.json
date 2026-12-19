@@ -1,7 +1,7 @@
 {
   "api_base": "https://api.jiedianliebiao.xyz",
   "app_apk_url": "https://mianbandz.xyz/getapk",
-  "app_latest_version": "0.4.20",
+  "app_latest_version": "0.4.30",
   "app_min_version": "0.4.0",
   "app_optimize": {
     "empty_text": "适合该应用的节点马上就来，先用全部节点里的美国节点",
@@ -28,7 +28,13 @@
           "电信专用日本"
         ],
         "sort": 1,
-        "tip": "TikTok 推荐节点 · 点节点即可连接"
+        "tip": "TikTok 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
         "enabled": true,
@@ -39,7 +45,13 @@
         "node_ids": [],
         "node_names": [],
         "sort": 2,
-        "tip": "X 全部节点可用 · 点节点即可连接"
+        "tip": "X 全部节点可用 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
         "enabled": true,
@@ -50,7 +62,13 @@
         "node_ids": [],
         "node_names": [],
         "sort": 3,
-        "tip": "YouTube 全部节点可用 · 点节点即可连接"
+        "tip": "YouTube 全部节点可用 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
         "enabled": true,
@@ -62,27 +80,65 @@
           84,
           23,
           77,
-          78
+          78,
+          82
         ],
         "node_names": [
           "推荐·高速⚡️香港",
           "高速⚡️日本",
           "电信专用香港",
-          "电信专用日本"
+          "电信专用日本",
+          "美国解锁（其他别连）"
         ],
         "sort": 4,
-        "tip": "Netflix 推荐节点 · 点节点即可连接"
+        "tip": "Netflix 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
-        "enabled": false,
+        "enabled": true,
         "icon_url": "https://mianbandz.xyz/dl/appicons/disney.png",
         "id": "disney",
         "match": "ids",
         "name": "Disney+",
-        "node_ids": [],
-        "node_names": [],
+        "node_ids": [
+          84,
+          23,
+          77,
+          78,
+          82,
+          24,
+          70,
+          79,
+          73,
+          22,
+          46
+        ],
+        "node_names": [
+          "推荐·高速⚡️香港",
+          "高速⚡️日本",
+          "电信专用香港",
+          "电信专用日本",
+          "美国解锁（其他别连）",
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "高速⚡️新加坡",
+          "高速⚡️香港",
+          "拥堵·高速⚡️土耳其"
+        ],
         "sort": 5,
-        "tip": "Disney+ 需要家宽节点 · 点节点即可连接"
+        "tip": "Disney+ 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
         "enabled": true,
@@ -100,7 +156,8 @@
           46,
           43,
           84,
-          77
+          77,
+          82
         ],
         "node_names": [
           "推荐·高速⚡️美国",
@@ -112,10 +169,18 @@
           "拥堵·高速⚡️土耳其",
           "拥堵·高速⚡️越南",
           "推荐·高速⚡️香港",
-          "电信专用香港"
+          "电信专用香港",
+          "美国解锁（其他别连）"
         ],
         "sort": 6,
-        "tip": "ChatGPT 推荐节点 · 点节点即可连接"
+        "tip": "ChatGPT 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe",
+          "ChatGPT.exe"
+        ]
       },
       {
         "enabled": true,
@@ -133,7 +198,8 @@
           46,
           43,
           84,
-          77
+          77,
+          82
         ],
         "node_names": [
           "推荐·高速⚡️美国",
@@ -145,10 +211,17 @@
           "拥堵·高速⚡️土耳其",
           "拥堵·高速⚡️越南",
           "推荐·高速⚡️香港",
-          "电信专用香港"
+          "电信专用香港",
+          "美国解锁（其他别连）"
         ],
         "sort": 7,
-        "tip": "Gemini 推荐节点 · 点节点即可连接"
+        "tip": "Gemini 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
       },
       {
         "enabled": true,
@@ -166,7 +239,8 @@
           46,
           43,
           84,
-          77
+          77,
+          82
         ],
         "node_names": [
           "推荐·高速⚡️美国",
@@ -178,16 +252,77 @@
           "拥堵·高速⚡️土耳其",
           "拥堵·高速⚡️越南",
           "推荐·高速⚡️香港",
-          "电信专用香港"
+          "电信专用香港",
+          "美国解锁（其他别连）"
         ],
         "sort": 8,
-        "tip": "Claude 推荐节点 · 点节点即可连接"
+        "tip": "Claude 推荐节点 · 点节点即可连接",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe"
+        ]
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/spotify.png",
+        "id": "spotify",
+        "match": "ids",
+        "name": "Spotify",
+        "node_ids": [
+          84,
+          24,
+          70,
+          79,
+          82,
+          23,
+          78,
+          73,
+          77,
+          22,
+          46,
+          43
+        ],
+        "node_names": [
+          "推荐·高速⚡️香港",
+          "推荐·高速⚡️美国",
+          "推荐·高速⚡️美国2",
+          "电信专用美国",
+          "美国解锁（其他别连）",
+          "高速⚡️日本",
+          "电信专用日本",
+          "高速⚡️新加坡",
+          "电信专用香港",
+          "高速⚡️香港",
+          "拥堵·高速⚡️土耳其",
+          "拥堵·高速⚡️越南"
+        ],
+        "sort": 9,
+        "tip": "Spotify 推荐节点 · 账号地区要和节点地区一致",
+        "desktop_processes": [
+          "chrome.exe",
+          "msedge.exe",
+          "firefox.exe",
+          "brave.exe",
+          "Spotify.exe"
+        ]
+      },
+      {
+        "enabled": true,
+        "icon_url": "https://mianbandz.xyz/dl/appicons/more.png",
+        "id": "more_apps",
+        "match": "link",
+        "name": "外网软件下载",
+        "sort": 10,
+        "url": "https://jxrj.cc/intro.html",
+        "url_backup": "http://156.226.168.226/intro.html"
       }
     ],
     "subtitle": "点应用，自动挑对节点",
     "title": "应用优化"
   },
-  "app_update_note": "本次优化了自动切换，增加了自动切换说明，修补了一些BUG。",
+  "app_update_note": "最新版添加了流媒解锁和应用优化。",
   "captcha_required": false,
   "config_urls": [
     "https://api.jiedianliebiao.xyz/getconfig",
@@ -225,17 +360,17 @@
     "被封使用·高速⚡️新加坡·备B",
     "被封使用·高速⚡️新加坡·备C"
   ],
-  "mac_download_url": "https://mianbandz.xyz/dl/wuxian-macos-arm64-v2.3.0.zip",
-  "mac_latest_version": "2.3.0",
+  "mac_download_url": "https://wuxian.one/dl/wuxian-macos-arm64-v2.4.0.zip",
+  "mac_latest_version": "2.4.0",
   "mac_min_version": "2.0.0",
-  "mac_update_note": "本次优化了自动切换，节点坏了会先换同节点的其他入口，修补了一些BUG。",
+  "mac_update_note": "新增代理应用模式和应用优化，规则与全局模式已分开修好，首次连接优先推荐香港节点。",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 51,
-  "win_download_url": "https://mianbandz.xyz/dl/wuxian-windows-x64-v2.3.0.zip",
-  "win_latest_version": "2.3.0",
+  "version": 62,
+  "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.4.0.zip",
+  "win_latest_version": "2.4.0",
   "win_min_version": "2.0.0",
-  "win_update_note": "本次优化了自动切换，节点坏了会先换同节点的其他入口，修补了一些BUG。",
+  "win_update_note": "新增代理应用模式和应用优化，规则与全局模式已分开修好，首次连接优先推荐香港节点。",
   "home_promo": {
     "enabled": true,
     "text": "外网入口👉",
@@ -247,5 +382,14 @@
   "node_list_read_timeout_ms": 10000,
   "node_list_race_enabled": true,
   "node_list_serial_fallback_enabled": true,
-  "panel_connect_timeout_ms": 4000
+  "panel_connect_timeout_ms": 4000,
+  "priority_nodes": {
+    "enabled": true,
+    "names": [
+      "推荐·高速⚡️香港"
+    ],
+    "badge": "推荐",
+    "pin_top": true,
+    "max_ratio": 1.5
+  }
 }
