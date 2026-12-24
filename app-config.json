@@ -322,8 +322,6 @@
     "https://api.jiedianliebiao.xyz/app-config.json",
     "https://mianbandz.xyz/app-config.json",
     "https://api.wuxian.one/app-config.json",
-    "https://dl.jxrj.cc/app-config.json",
-    "https://cdn.jsdelivr.net/gh/kaiyuanyiqie/public-assets@main/app-config.json",
     "https://raw.githubusercontent.com/kaiyuanyiqie/public-assets/main/app-config.json",
     "http://43.249.174.201/app-config.json",
     "http://156.231.117.128/app-config.json"
@@ -358,7 +356,7 @@
   "mac_update_note": "新增代理应用模式和应用优化，规则与全局模式已分开修好，首次连接优先推荐香港节点。",
   "panel_url": "https://mianbandz.xyz",
   "relay_url": "https://mianbandz.xyz/api/chat",
-  "version": 69,
+  "version": 70,
   "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.4.0.zip",
   "win_latest_version": "2.4.0",
   "win_min_version": "2.0.0",
@@ -381,7 +379,6 @@
       "高速☀️香港",
       "推荐·高速⚡️美国",
       "高速🌙香港",
-      "美国解锁（其他别连）",
       "推荐·高速⚡️日本"
     ],
     "badge": "推荐",
