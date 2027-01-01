@@ -346,7 +346,7 @@
  "captcha_required": false,
  "config_urls": [
   "https://api.jiedianliebiao.xyz/getconfig",
-  "http://103.112.175.81/getconfig",
+  "http://154.83.86.208/getconfig",
   "https://api.jiedianliebiao.xyz/app-config.json",
   "https://mianbandz.xyz/app-config.json",
   "https://api.wuxian.one/app-config.json",
@@ -384,7 +384,7 @@
  "mac_update_note": "新增代理应用模式和应用优化，规则与全局模式已分开修好，首次连接优先推荐香港节点。",
  "panel_url": "https://mianbandz.xyz",
  "relay_url": "https://mianbandz.xyz/api/chat",
- "version": 96,
+ "version": 97,
  "downloads_url": "https://wuxian.one/",
  "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.6.0-transition.zip",
  "win_latest_version": "2.6.0",
