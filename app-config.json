@@ -384,7 +384,7 @@
  "mac_update_note": "新增代理应用模式和应用优化，规则与全局模式已分开修好，首次连接优先推荐香港节点。",
  "panel_url": "https://mianbandz.xyz",
  "relay_url": "https://mianbandz.xyz/api/chat",
- "version": 95,
+ "version": 96,
  "downloads_url": "https://wuxian.one/",
  "win_download_url": "https://wuxian.one/dl/wuxian-windows-x64-v2.6.0-transition.zip",
  "win_latest_version": "2.6.0",
@@ -405,8 +405,8 @@
  "priority_nodes": {
   "enabled": true,
   "names": [
-   "高速🌙香港",
    "推荐·高速⚡️美国",
+   "高速🌙香港",
    "高速☀️香港",
    "推荐·高速⚡️美国2",
    "高速⚡️台湾",
